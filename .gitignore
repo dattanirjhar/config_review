@@ -1,0 +1,32 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local device exports and generated review evidence
+Config/
+Configs/
+Reports/
+*.conf
+*.cfg
+*.cfgx
+*.config
+*.xml
+*.log
+*.bak
+*.backup
+*.txt
+!requirements.txt
+*.xlsx
+*.docx
+*.json
+*.csv
+
+# Local credentials and tool settings
+.aws/
+.agents/
+.codex/
+.env
+.env.*
+*.pem
+*.key
